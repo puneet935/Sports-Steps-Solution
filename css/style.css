@@ -20,6 +20,11 @@
     
 }
 
+.mobile {
+  text-decoration: none;
+  color: black;
+}
+
 /* navbar hover effect */
 .animated-underline {
   position: relative;
@@ -681,4 +686,74 @@ button.finbyz-button:focus:before{
   }
 }
 
-
+/*------------------- sports categaries  -------------------------*/
+ .hc-dim {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+    gap: 12px;
+    width: min(100%, 700px);
+  } 
+  .hc-dim__card {
+    position: relative;
+    padding: 8px 8px 12px;
+    border-radius: 14px;
+    background: #fff;
+    color: #1c1f2b;
+    box-shadow: 0 1px 3px rgba(28, 31, 43, .1);
+    transition: opacity .25s ease-out;
+  }
+  .hc-dim__card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    height: auto;
+    border-radius: 9px;
+    object-fit: cover;
+  }
+  .hc-dim__title {
+    margin: 10px 4px 0;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: normal;
+    color: inherit;
+  }
+  .hc-dim__link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .hc-dim__link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 14px;
+  }
+  .hc-dim__link:focus-visible {
+    outline: none;
+  }
+  .hc-dim__link:focus-visible::after {
+    outline: 3px solid #3b2fd0;
+    outline-offset: 3px;
+  }
+  .hc-dim__meta {
+    margin: 3px 4px 0;
+    font-size: 12.5px;
+    color: #5a6070;
+  }
+  .hc-dim:has(.hc-dim__link:focus-visible) .hc-dim__card:not(:focus-within) {
+    opacity: .45;
+  }
+  @media (hover: hover) {
+    .hc-dim:has(.hc-dim__card:hover) .hc-dim__card:not(:hover) {
+      opacity: .45;
+    }
+  }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .hc-dim__card {
+      transition: opacity .25s ease-out, transform .3s cubic-bezier(.2, .7, .3, 1);
+    }
+    .hc-dim__card:hover {
+      transform: translateY(-4px);
+    }
+  }
