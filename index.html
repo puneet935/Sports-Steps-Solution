@@ -60,7 +60,7 @@
                             <a class="nav-link active animated-underline" aria-current="page" href="index.html">Home</a>
 
                         </li>
-                        <li class="nav-item dropdown">
+                        <!-- <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="sport.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             Sports
                         </a>
@@ -72,7 +72,22 @@
                             <li><a class="dropdown-item" href="sport.html">Badminton </a></li>
                             <li><a class="dropdown-item" href="sport.html">Basketball </a></li>
                         </ul>
-                        </li>
+                        </li> -->
+
+                         <li class="nav-item dropdown"><a class="nav-link nav-link active animated-underline" data-bs-toggle="dropdown" id="dropdownMenuButton1"  href="#">Sports▾</a>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                <li><a class="dropdown-item" href="sport.html">Cricket</a></li>
+                                <li><a class="dropdown-item" href="sport.html">Football</a></li>
+                                <li><a class="dropdown-item" href="sport.html">Tennis</a></li>
+                                <li><a class="dropdown-item" href="sport.html">Pickleball</a></li>
+                                <li><a class="dropdown-item" href="sport.html">Badminton </a></li>
+                                <li><a class="dropdown-item" href="sport.html">Basketball </a></li>
+                            </ul>
+                        </li>  
+                        
+
+
+<!-- 
                         <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#service" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             Services
@@ -83,8 +98,18 @@
                             <li><a class="dropdown-item" href="#service">Design</a></li>
                             <li><a class="dropdown-item" href="#service">Fencing</a></li>
                         </ul>
-                        </li>
-                        <li class="nav-item dropdown">
+                        </li> -->
+
+                        <li class="nav-item dropdown"><a class="nav-link nav-link active animated-underline" data-bs-toggle="dropdown" id="dropdownMenuButton1"  href="#">Services▾</a>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                <li><a class="dropdown-item" href="#service">Maintenance</a></li>
+                                <li><a class="dropdown-item" href="#service">Construction</a></li>
+                                <li><a class="dropdown-item" href="#service">Design</a></li>
+                                <li><a class="dropdown-item" href="#service">Fencing</a></li>
+                            </ul>
+                        </li>  
+
+                        <!-- <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#surface" role="button" data-bs-toggle="dropdown" aria-expanded="false">
                             Surfaces
                         </a>
@@ -95,7 +120,17 @@
                             <li><a class="dropdown-item" href="#surface">Courts</a></li>
                             <li><a class="dropdown-item" href="#surface">Tracks</a></li>
                         </ul>
-                        </li>  
+                        </li>   -->
+
+                        <li class="nav-item dropdown"><a class="nav-link nav-link active animated-underline" data-bs-toggle="dropdown" id="dropdownMenuButton1"  href="#">Surfaces▾</a>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                                <li><a class="dropdown-item" href="#surface">Synthetic Grass</a></li>
+                                <li><a class="dropdown-item" href="#surface">Hybrid Grass</a></li>
+                                <li><a class="dropdown-item" href="#surface">Natural Grass</a></li>
+                                <li><a class="dropdown-item" href="#surface">Courts</a></li>
+                                <li><a class="dropdown-item" href="#surface">Tracks</a></li>
+                            </ul>
+                        </li> 
 
                         <li class="nav-item">
                             <a class="nav-link animated-underline" aria-current="page" href="about.html">About Us</a>
@@ -119,7 +154,7 @@
 <!-- navbar ended -->
 
 <!-- modal fuction -->
-
+<!-- 
 <div class="modal fade" id="contact" tabindex="-1" aria-labelledby="contactopen" aria-hidden="true">
   <div class="modal-dialog">
     <div class="modal-content">
@@ -130,13 +165,65 @@
       <div class="modal-body text-center">
             <div class="row">
                 <div class="col-md-6"><input type="text" placeholder="Name" class="form-control"></div>
-                <div class="col-md-6"><input class="form-control"  type="email" placeholder="Your Email Id"></div>
+                <div class="col-md-6"><input type="number" placeholder="Mobile Number" class="form-control"></div>
             </div><br>
-
+            <div class="row">
+                <div class="col-md-6"><input class="form-control"  type="email" placeholder="Your Email Id"></div>
+                </div>
+            </div><br>
              <textarea id="message" name="message" rows="5" required class="form-control" placeholder="Your Message"></textarea><br>
             <button type="submit" class="btn btn-success border border-1 rounded-0">Send</button><br>
       </div>
 
+    </div>
+  </div> -->
+
+<div class="modal fade" id="contact" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal_contact">
+    <div class="modal-content">
+      <div class="col-md pt-5 appoint_modal">
+      <h2>Contact Us </h2><br>
+      <form class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6 position-relative">
+          <input type="text" class="form-control" id="validationTooltip01" placeholder="Enter Name" required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        <div class="col-md-6 position-relative">
+          <input type="number" class="form-control" id="validationTooltip02" placeholder="Mobile No." required>
+          <div class="valid-tooltip">
+            Looks good!
+          </div>
+        </div>
+        
+
+        <div class="col-md-6 position-relative">
+          <input type="email" class="form-control" id="validationTooltip02" placeholder="Email ID" required>
+        </div>
+        <div class="col-md-6 position-relative">
+          <input type="text" class="form-control" id="validationTooltip02" placeholder="Your Message" required>
+        </div>
+
+        <div class="col-md-6 position-relative">
+          <div class="input-group has-validation">
+             <label for="exampleFormControlTextarea1" class="form-label"></label>
+              <textarea class="form-control" placeholder="Your Address" id="exampleFormControlTextarea1" rows="3"></textarea>
+            <div class="invalid-tooltip">
+              Please choose a unique and valid username.
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <!-- <button class="btn btn-primary" type="submit">Submit form</button> -->
+          <button type="button" class="modal_book">Send</button>
+        </div>
+      </form>
+    </div>  
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
     </div>
   </div>
 </div>
@@ -224,7 +311,7 @@
                         <h3>Cricket</h3>
                         <p>This is a longer card with supporting text below as a natural
                                 lead-in to additional content. This content is a little bit longer.</p>
-                        <a href="sport.html"><button class="btn btn-info ">More...</button></a>     
+                        <a href="sport.html"><button class="btn btn-info modal_book">More...</button></a>     
                     </div>
                 </div>
             </div>
@@ -244,7 +331,7 @@
                         <h3>Tennis</h3>
                         <p>This is a longer card with supporting text below as a natural
                                 lead-in to additional content. This content is a little bit longer.</p>
-                        <a href="sport.html"><button class="btn btn-info">More...</button></a>     
+                        <a href="sport.html"><button class="btn btn-info modal_book">More...</button></a>     
                     </div>
                 </div>
             </div>
@@ -264,7 +351,7 @@
                         <h3>Basketball</h3>
                         <p>This is a longer card with supporting text below as a natural
                                 lead-in to additional content. This content is a little bit longer.</p>
-                        <a href="sport.html"><button class="btn btn-info">More...</button></a>
+                        <a href="sport.html"><button class="btn btn-info modal_book">More...</button></a>
                     </div>
                 </div>
             </div>
@@ -437,7 +524,7 @@
                     <input type="email" class="form-control rounded-0" placeholder="Email"><br>
                     <input type="text" class="form-control rounded-0" placeholder="Enter City Name"><br>
                     <textarea id="message" name="message" rows="4" required class="form-control rounded-0" placeholder="Your Messages...."></textarea><br>
-                    <button type="submit" class="btn btn-success border border-1 rounded-0 float-end ">Submit</button><br>
+                    <button type="submit" class="btn btn-book_now"><span class="now"> Submit </span></button><br>
 
                 </div>
             </div>

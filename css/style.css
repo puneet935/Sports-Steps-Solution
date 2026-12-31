@@ -19,6 +19,53 @@
     margin-bottom: 50px;
     
 }
+/* contact modal */
+
+.appoint_modal {
+  padding: 15px;
+}
+
+.modal_book {
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  background-color: white;
+  box-shadow: rgb(0 0 0 / 5%) 0 0 8px;
+  letter-spacing: 1.5px;
+  /* text-transform: uppercase; */
+  font-size: 15px;
+  transition: all 0.5s ease;
+  border: 1px solid  hsl(190, 80%, 48%);
+  color: #034853;
+}
+
+.modal_book:hover {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+}
+
+.modal_book:active {
+  letter-spacing: 3px;
+  background-color: hsl(190, 80%, 48%);
+  color: hsl(0, 0%, 100%);
+  box-shadow: rgb(24, 171, 220) 0px 0px 0px 0px;
+  transform: translateY(10px);
+  transition: 100ms;
+}
+.modal h2 {
+  color: #177d9ffa;
+  text-align: center;
+  padding: 5px 0px;
+  text-shadow:2px 3px 6px rgb(67, 66, 66) ;
+}
+
+
+
+
+
+
 
 .mobile {
   text-decoration: none;
@@ -110,7 +157,7 @@
 /* navbar a */
 
 .dropdown :hover{
-    color: rgb(224, 33, 7);
+    color: rgb(4, 136, 72);
     transform: translateY(1px);
 }
 .dropdown a:hover::before{
@@ -757,3 +804,50 @@ button.finbyz-button:focus:before{
       transform: translateY(-4px);
     }
   }
+
+
+  /*============== contact us form =================*/
+  
+.now{
+  text-decoration: none;
+  color: rgb(244, 236, 236);
+}
+
+.btn-book_now {
+  color: #edf2ef;
+  transition: all 0.5s;
+  position: relative;
+}
+.btn-book_now::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-color: rgba(18, 150, 6, 0.379);
+  transition: all 0.3s;
+}
+.btn-book_now:hover::before {
+  opacity: 0 ;
+  transform: scale(0.5,0.5);
+}
+.btn-book_now::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  opacity: 0;
+  transition: all 0.3s;
+  border: 1px solid rgba(36, 233, 33, 0.767);
+  transform: scale(1.2,1.2);
+}
+.btn-book_now:hover::after {
+  opacity: 1;
+  transform: scale(1,1);
+}
+  
